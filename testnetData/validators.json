@@ -3680,5 +3680,32 @@
     "description": "Trust the Vault. Stake. Earn Rewards.",
     "x": "https://x.com/vaultstaking",
     "updatedAt": "2026-11-23T07:07:40.752Z"
+  },
+  "02bf2346d260da14ca1f14862d74881c29afd6a0176b10ec402f0fdfeac92c6e5c": {
+    "secp": "02bf2346d260da14ca1f14862d74881c29afd6a0176b10ec402f0fdfeac92c6e5c",
+    "name": "bitszn | valopers.com",
+    "logo": "https://bitszn.com/logo/bitszn_light.svg",
+    "website": "https://bitszn.com",
+    "description": "bitszn | Valopers is a professional blockchain validator and infrastructure provider operating validators, explorers and blockchain analytics across multiple networks.",
+    "x": "https://x.com/bitszn_com",
+    "updatedAt": "2026-11-28T00:50:05.284Z"
+  },
+  "02262f24cd345177c36afb76fcfc8f0764b4d3f96ae3c72d5e4b6db3c6d3e35490": {
+    "secp": "02262f24cd345177c36afb76fcfc8f0764b4d3f96ae3c72d5e4b6db3c6d3e35490",
+    "name": "rustemar",
+    "logo": "https://rustemar.dev/img/favicon.svg",
+    "website": "https://rustemar.dev/",
+    "description": "Independent Monad Testnet operator and maintainer of monad-ops, an open-source node monitoring and alerting tool.",
+    "x": "https://x.com/hukutu4_eth",
+    "updatedAt": "2026-11-30T23:39:16.981Z"
+  },
+  "03187d850b7bb4f90fd90f5ab1c750bf9b470cd282e53018e449b28dcb941966b7": {
+    "secp": "03187d850b7bb4f90fd90f5ab1c750bf9b470cd282e53018e449b28dcb941966b7",
+    "name": "ProofLines",
+    "logo": "https://prooflines.org/assets/prooflines-logo-512-transparent.png",
+    "website": "https://prooflines.org/monad/",
+    "description": "Independent Monad operator. We build open, off-node network tools: monad-sonar, the geo-latency map and the VDP tracker.",
+    "x": "",
+    "updatedAt": "2026-11-30T23:39:16.981Z"
   }
 }
